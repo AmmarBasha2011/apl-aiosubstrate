@@ -1,0 +1,20 @@
+{
+  "name": "aiosubstrate",
+  "package": "aiosubstrate",
+  "version": "1.0.0",
+  "title": "مكتبة aiosubstrate — مكتبة aiosubstrate للغة APL للغة APL",
+  "description": "مكتبة aiosubstrate للغة APL. كلمات عربية للغة APL تلف حزمة aiosubstrate.",
+  "entry": "aiosubstrate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiosubstrate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiosubstrate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiosubstrate"
+}
