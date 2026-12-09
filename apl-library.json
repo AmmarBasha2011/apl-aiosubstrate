@@ -3,7 +3,7 @@
  "package": "aiosubstrate",
  "version": "1.0.0",
  "title": "مكتبة aiosubstrate للغة APL",
- "description": "مكتبة aiosubstrate للغة APL. كلمات عربية للغة APL تلف حزمة aiosubstrate.",
+ "description": "التعامل مع عقدة Substrate بأسماء عربية: مفاتيح التخزين وكائنات SCALE وإغلاق الاتصال.",
  "entry": "aiosubstrate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
